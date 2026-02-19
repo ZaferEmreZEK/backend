@@ -1,0 +1,60 @@
+# ─── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ─── Virtual Environment ──────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env/
+
+# ─── Environment Variables (ŞİFRE VE SECRET KEY BURADA) ──────────
+.env
+.env.*
+!.env.example
+
+# ─── IDE / Editor ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# ─── OS ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── FastAPI / Uvicorn ────────────────────────────────────────────
+*.log
+uvicorn*.log
+
+# ─── Alembic (migration geçmişi kendi versiyonlanır, DB bağlantısı değil) ──
+alembic.ini
+# Alembic klasörünü commit etmek istersen bu satırı kaldır:
+# alembic/
+
+# ─── Test & Coverage ──────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.pytest_cache
+
+# ─── Build / Dist ─────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ─── Jupyter (eğer analiz notebook'u gelirse) ─────────────────────
+.ipynb_checkpoints/
+
+# ─── Docker (ileride eklenirse) ───────────────────────────────────
+*.env.docker
